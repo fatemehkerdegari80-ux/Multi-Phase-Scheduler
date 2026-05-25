@@ -1,0 +1,14 @@
+D:\algorithm proj\obj\Debug\net9.0\algorithm proj.GeneratedMSBuildEditorConfig.editorconfig
+D:\algorithm proj\obj\Debug\net9.0\algorithm proj.AssemblyInfoInputs.cache
+D:\algorithm proj\obj\Debug\net9.0\algorithm proj.AssemblyInfo.cs
+D:\algorithm proj\obj\Debug\net9.0\algorithm proj.csproj.CoreCompileInputs.cache
+D:\algorithm proj\bin\Debug\net9.0\algorithm proj.exe
+D:\algorithm proj\bin\Debug\net9.0\algorithm proj.deps.json
+D:\algorithm proj\bin\Debug\net9.0\algorithm proj.runtimeconfig.json
+D:\algorithm proj\bin\Debug\net9.0\algorithm proj.dll
+D:\algorithm proj\bin\Debug\net9.0\algorithm proj.pdb
+D:\algorithm proj\obj\Debug\net9.0\algorithm proj.dll
+D:\algorithm proj\obj\Debug\net9.0\refint\algorithm proj.dll
+D:\algorithm proj\obj\Debug\net9.0\algorithm proj.pdb
+D:\algorithm proj\obj\Debug\net9.0\algorithm proj.genruntimeconfig.cache
+D:\algorithm proj\obj\Debug\net9.0\ref\algorithm proj.dll

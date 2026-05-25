@@ -1,0 +1,60 @@
+{
+  "tasks": [
+    {
+      "id": "T1",
+      "cpu": 2,
+      "ram": 2,
+      "deadline": 10,
+      "duration": 3
+    },
+    {
+      "id": "T2",
+      "cpu": 2,
+      "ram": 2,
+      "deadline": 10,
+      "duration": 4
+    },
+    {
+      "id": "T3",
+      "cpu": 2,
+      "ram": 2,
+      "deadline": 10,
+      "duration": 4
+    },
+    {
+      "id": "T4",
+      "cpu": 3,
+      "ram": 4,
+      "deadline": 8,
+      "duration": 5
+    }
+  ],
+  "nodes": [
+    {
+      "id": "N1",
+      "cpu_capacity": 10,
+      "ram_capacity": 16
+    },
+    {
+      "id": "N2",
+      "cpu_capacity": 10,
+      "ram_capacity": 16
+    }
+  ],
+  "exec_cost": {
+    "T1": { "N1": 1, "N2": 100 },
+    "T2": { "N1": 1, "N2": 100 },
+    "T3": { "N1": 1, "N2": 100 },
+    "T4": { "N1": 1, "N2": 100 }
+  },
+  "dependencies": [
+    {
+      "before": "T1",
+      "after": "T2"
+    },
+    {
+      "before": "T2",
+      "after": "T3"
+    }
+  ]
+}
